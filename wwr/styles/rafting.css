@@ -317,7 +317,7 @@ code {
     color: var(--secondary-color);
 }
 
-.home-info figcaption{
+.home-info figcaption a {
     display: inline-block;
     padding: 12px 24px;
     background-color: var(--accent2-color);
