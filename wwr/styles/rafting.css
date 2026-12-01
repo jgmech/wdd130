@@ -116,6 +116,37 @@ article {
     grid-column: 1/4;
 }
 
+.home-news h2 {
+    grid-column: 1/4;
+    margin-top: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.book{
+    position: absolute;
+    top: 130px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: inline-block;
+    padding: 12px 24px;
+    background-color: var(--accent2-color);
+    color: var(--secondary-color);
+    text-decoration: none;
+    border-radius: .5rem;
+    font-weight: bold;
+}
+
+.home-h2{
+    position: absolute;
+    top: 60px;
+    width: 100%;
+    padding: 16px;
+    text-align: center;
+    background-color: transparent;
+    color: var(--primary-color);
+
+}
+
 .history img {
     width: 100%;
     padding-top: 20px;
@@ -157,12 +188,25 @@ h2 {
     background-color: var(--primary-color);
     opacity: 1;
     top: 0%;
+}
 
+.hero-home-clear{
+    background-color: transparent;
+    opacity: 1;
+    color: var(--primary-color);
 }
 
 .map {
     display: grid;
     grid-template-columns: 1fr 1fr;
+    align-items: center;
+    padding: 20px;
+    background-color: var(--primary-color);
+}
+
+.home-news{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
     align-items: center;
     padding: 20px;
     background-color: var(--primary-color);
@@ -252,4 +296,36 @@ code {
     height: auto;
     display: block;
     padding-top: 10px;
+}
+
+.home-info{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: .5rem;
+}
+
+.home-info img{
+    width: 100%;
+    height: auto;
+    display: block;
+    padding-top: 10px;
+}
+
+.home-info a{
+    display: block;
+    text-decoration: none;
+    color: var(--secondary-color);
+}
+
+.home-info figcaption{
+    display: inline-block;
+    padding: 12px 24px;
+    background-color: var(--accent2-color);
+    border-radius: .5rem;
+    font-weight: bold;
+    margin-top: .5rem;
+}
+
+.home-info figure{
+    text-align: center;
 }
