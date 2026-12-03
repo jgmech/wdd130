@@ -50,12 +50,13 @@ nav a {
 }
 
 h1,
-h2, h3 {
+h2,
+h3 {
     font-family: var(--heading-font);
     color: var(--secondary-color);
 }
 
-h3{
+h3 {
     margin: 1rem;
 }
 
@@ -109,6 +110,13 @@ article {
 
 }
 
+.employee-gallery figcaption {
+    text-align: center;
+    font-size: large;
+    font-weight: bold;
+    padding-top: 5px;
+}
+
 .history {
     display: grid;
     grid-template-columns: 1fr 200px 1fr;
@@ -116,15 +124,15 @@ article {
     padding: 20px;
 }
 
-.trips{
-    display:grid;
+.trips {
+    display: grid;
     grid-template-columns: 1fr 1fr;
     align-items: center;
     padding: 20px;
     bottom: 500px;
 }
 
-.trip-position{
+.trip-position {
     position: relative;
 }
 
@@ -134,7 +142,7 @@ article {
     height: auto;
 }
 
-.trip-position article{
+.trip-position article {
     position: absolute;
     margin: 0;
     top: 0px;
@@ -146,7 +154,7 @@ article {
     color: var(--secondary-color);
 }
 
-.trips h2{
+.trips h2 {
     grid-column: 1/3;
     font-size: xx-large;
 }
@@ -161,9 +169,13 @@ article {
     border-radius: .5rem;
     font-weight: bold;
     margin-top: .5rem;
+    font-size: larger;
 }
 
-
+.trips p {
+    font-size: larger;
+    font-weight: bold;
+}
 
 .history h2 {
     grid-column: 1/4;
@@ -175,7 +187,7 @@ article {
     margin-bottom: 1.5rem;
 }
 
-.book{
+.book {
     position: absolute;
     top: 130px;
     left: 50%;
@@ -189,7 +201,7 @@ article {
     font-weight: bold;
 }
 
-.home-h2{
+.home-h2 {
     position: absolute;
     top: 60px;
     width: 100%;
@@ -220,7 +232,8 @@ article {
     padding-top: 10px;
 }
 
-h2, h3 {
+h2,
+h3 {
     text-align: center;
     background-color: var(--primary-color);
     color: var(--secondary-color);
@@ -243,7 +256,7 @@ h2, h3 {
     top: 0%;
 }
 
-.hero-home-clear{
+.hero-home-clear {
     background-color: transparent;
     opacity: 1;
     color: var(--primary-color);
@@ -257,7 +270,7 @@ h2, h3 {
     background-color: var(--primary-color);
 }
 
-.home-news{
+.home-news {
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
     align-items: center;
@@ -272,6 +285,10 @@ h2, h3 {
 .box {
     margin: .5rem;
     padding: .5rem;
+}
+
+.clear-art-back {
+    background-color: var(--primary-color);
 }
 
 .border-box {
@@ -351,20 +368,20 @@ code {
     padding-top: 10px;
 }
 
-.home-info{
+.home-info {
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: .5rem;
 }
 
-.home-info img{
+.home-info img {
     width: 100%;
     height: auto;
     display: block;
     padding-top: 10px;
 }
 
-.home-info a{
+.home-info a {
     display: block;
     text-decoration: none;
     color: var(--secondary-color);
@@ -379,6 +396,40 @@ code {
     margin-top: .5rem;
 }
 
-.home-info figure{
+.home-info figure {
     text-align: center;
+}
+
+table {
+    border: 3px solid var(--secondary-color);
+    border-collapse: collapse;
+    letter-spacing: 1px;
+    margin: 1rem;
+}
+
+th,
+td {
+    border: 3px solid var(--secondary-color);
+    text-align: center;
+    padding: 8px 12px;
+}
+
+thead tr,
+tfoot tr {
+    background-color: var(--accent2-color);
+    color: var(--secondary-color);
+    font-weight: bold;
+}
+
+tbody {
+    background-color: var(--primary-color);
+}
+
+.table-cont {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: auto;
+    width: 100%;
+    padding: 5px;
 }
